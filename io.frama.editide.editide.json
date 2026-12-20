@@ -174,8 +174,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://editide.frama.io/assets/releases/4.0.6/editide-4.0.6.tar.xz",
-                    "sha256": "5f9656a761d5631d5681a6c0ebb36a275e9da49a64d47f7ac6615b47b86849f5"
+                    "url": "https://editide.frama.io/assets/releases/4.0.7/editide-4.0.7.tar.xz",
+                    "sha256": "c28ce37da60a0b45d20cac6bcd6cbf9350176adc3654d325c9a60e20c1cf68e5"
                 }
             ],
             "post-install": [
